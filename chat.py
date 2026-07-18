@@ -26,7 +26,7 @@ if prompt := st.chat_input("Ask me anything to research..."):
 
     with st.chat_message("assistant"):
         with st.spinner("Researching..."):
-            result = app.invoke(input={"input": prompt})
+            result = app.invoke(input={"user_input": prompt})
             answer = result.get("summary", "Sorry, I couldn't find an answer.")
         st.markdown(answer)
 

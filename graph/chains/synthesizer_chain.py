@@ -37,7 +37,10 @@ Output format:
 prompt = ChatPromptTemplate.from_messages(
     [
         ("system", system),
-        ("human", "Search results:\n\n{results}\n\n"),
+        (
+            "human",
+            "Original Request: {user_input}\n\nSearch results details:\n{results}",
+        ),
     ]
 )
 

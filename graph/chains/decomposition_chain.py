@@ -38,7 +38,7 @@ Queries:
 prompt = ChatPromptTemplate.from_messages(
     [
         ("system", system),
-        ("human", "User request:\n\n{input}\n\n"),
+        ("human", "User request:\n\n{user_input}\n\n"),
     ]
 )
 
